@@ -6,3 +6,15 @@
 - Added isolated dependencies, source collection, PDF checks, typed tables, coverage reporting, manual intake, offline evidence page and tests.
 - Preserved a damaged transport log as data/original_requests.bak, excluded one partial timeout fragment from the working log and moved subsequent writes to per-attempt files. Checked raw file coverage against saved records.
 - Added ignored data and local artifacts. No changes to AGENTS.md or PROJECT_SPEC.md. No training or M2 work.
+
+## 22 December 2026
+
+- Recorded student M1 pilot acceptance. Added hash-keyed text extraction, optional Windows OCR, section and financial table parsing, reviewed corrections, provenance, Paytm evidence and regression tests. Preserved M1 source, outputs, dependency pins and review page.
+- Corrected text-layer errors against printed figures, including September 2026 revenue read as 2.648 instead of 2,648 crore. Kept original text. Tagged IPO historical financials separately.
+- Added a separate M2 dependency lock and Windows instructions. Used a fresh pytest folder following access denial on the existing one. No predictive or NLP model work.
+
+## 22 December 2026 - Official title correction
+
+Official title corrected in the specification, documentation, source snapshots and both offline review pages.
+
+AI based stock investment assessment using IPOs and Financial Report analysis

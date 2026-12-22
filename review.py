@@ -44,12 +44,12 @@ def main():
     docs = docs[docs.validation_status=="verified"]
     monthly = read(OUT/"PAYTM_monthly_NSE.csv","monthly")
     page = ROOT/"review.html"
-    html = ['''<!doctype html><meta charset="utf-8"><title>Module 1 evidence</title>
+    html = ['''<!doctype html><meta charset="utf-8"><title>AI based stock investment assessment using IPOs and Financial Report analysis</title>
 <style>body{margin:3em auto;width:90%;max-width:1000px;color:#172f43;font:16px/1.5 Segoe UI,sans-serif}
 table{border-collapse:collapse;width:100%}td,th{padding:6px;text-align:left;border-bottom:1px solid #becfd6}
 h2,a{color:#006963}small{color:#485868}svg{width:100%}</style>
 <small>SRIT · C01 · 26 December 2026 review · Data check 21 December</small>
-<h1>AI-Based Investment Assessment of Stocks Using IPO Documents and Quarterly Financial Reports</h1>
+<h1>AI based stock investment assessment using IPOs and Financial Report analysis</h1>
 <h2>Module 1 · Acquisition evidence</h2>
 <p>Preliminary descriptive inventory. No forecast or recommendation. Filing dates and return series remain incomplete.</p>''']
     coverage["company_id"] = coverage.company_id.map({k:v[0] for k,v in PILOT.items()})

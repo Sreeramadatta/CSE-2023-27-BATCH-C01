@@ -1,4 +1,4 @@
-﻿# AI-Based Investment Assessment of Stocks Using IPO Documents and Quarterly Financial Reports
+﻿# AI based stock investment assessment using IPOs and Financial Report analysis
 
 ## Accelerated delivery approved 21 December 2026
 
@@ -112,3 +112,7 @@ Explicit pandas schemas for every file. Use string identifiers including leading
 ## M1 delivery checkpoint · 21 December
 
 Paytm is the proposed demonstration issuer. Source scripts are in the repository root for simple PowerShell execution. See MODULE1.md for actual paths and PROGRESS.md for measured coverage. Monthly ranges are descriptive evidence only. Daily data and approval remain outstanding.
+
+## 22 December · M2 review gate
+
+M1 pilot accepted. M2 generated a Paytm evidence page ahead of the 26 December review. Verify the separate quarter, six-month cash flow and balance-sheet examples. Further modules require student approval. December 31 remains a high-risk descriptive MVP deadline.

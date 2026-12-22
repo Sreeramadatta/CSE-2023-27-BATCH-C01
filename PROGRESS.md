@@ -1,4 +1,4 @@
-﻿# AI-Based Investment Assessment of Stocks Using IPO Documents and Quarterly Financial Reports
+﻿# AI based stock investment assessment using IPOs and Financial Report analysis
 
 ## 21 December 2026 · M1 pilot submitted for inspection
 
@@ -11,3 +11,11 @@ M1 has usable Paytm evidence. Full coverage incomplete. No module signed off. M2
 - 26 December acquisition demonstration ready. Further descriptive outputs depend on approvals. A narrow offline descriptive MVP by 31 December is at risk. Scientifically validated prediction and complete historical delivery cannot be promised on this schedule.
 
 Next decision is student inspection and acceptance of partial coverage for Paytm-first M2. Keep market and timing gaps open. See data/validation/manual_checklist.csv. No changes to approved methodology.
+
+## 22 December 2026 · M1 pilot accepted, M2 submitted for verification
+
+The student verified the M1 browser page, Git exclusions and 13 tests. The team owns missing filings and the owner is collecting market data. Acquisition remains partial. Only M2 was authorized. No M3 or M4 work started.
+
+Processed 38 PDFs and 9,012 pages. 192 financial table pages, including alternate copies. 343 normalized rows, 83 visually checked and 260 unreviewed. The 20 Paytm quarters have checked consolidated revenue, other income and total income. Cash flows in the latest sample cover six months. 126 Windows OCR attempts, 121 nonempty. 599 review entries. Two repeat runs reused all 38 documents and 498 local M2 files had identical hashes. 25 tests passed in 3.54 seconds using a fresh project-local pytest directory. All 47 local HTML targets resolve. Browser appearance awaits student inspection.
+
+Next gate is student verification of MODULE2.md and data/module2/review.html. M3 can start with reviewed text after approval. M4 can later use reviewed subsets only. Full statement coverage, release timing, XBRL checks, complete market data and representative accuracy evaluation remain open. The December 26 extraction sample is available. A December 31 end-to-end MVP remains at risk.

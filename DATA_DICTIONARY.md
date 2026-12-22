@@ -14,3 +14,11 @@ See tables.py for the complete ordered column lists, nullable types and CSV read
 | validation/source_log.csv | HTTP attempts, including earlier failures. See also requests.jsonl, attempts and discovery pages. A successful retry does not erase an earlier failure. |
 | market/PAYTM_monthly_NSE.csv | date is a calendar month key only. November 2021 starts at listing. High and low in INR, total NSE volume in shares, pages is one-based PDF page, hash and link identify annual report. No synthetic daily values. |
 | validation/market_coverage.csv | Daily file status, row count and dates. Zero rows indicates missing history. Manual daily stock and TRI contracts are in MODULE1.md. |
+
+## Module 2 · data/module2
+
+- coverage.csv joins document_id to source metadata, physical page count, OCR count, detected table pages, raw cache, coverage and missing consolidated labels. Missing includes unsupported and genuinely unreported fields.
+- pages/*.jsonl holds original extracted text, lines and text-layer status. documents/<document_id>/clean.jsonl holds cleaned text, one-based page, primary section and OCR flag. sections.json records inferred inclusive spans. tables.jsonl includes raw header and row text, column role candidates and statement type. summary.json is the incremental cache.
+- financial_metrics.csv includes all candidate and checked rows with provenance. verified_metrics.csv contains only visually reviewed values. Source line numbers are one-based grouped lines, blank for manual-only records. Scope is consolidated or standalone. Duration is quarter, half_year, year or as_at. Original reported values and units remain alongside normalized INR or INR/share. Status distinguishes text candidate, visual match and visual transcription. Publication time may remain blank. No availability assumption. Audit signals are header hints only.
+- ipo_disclosures.csv indexes source-linked page excerpts by tag. Use the full clean page for context. Review repeated sections across prospectus versions. page_checks.csv and disclosure_checks.csv in the project root store review evidence.
+- issues.csv has document, page and reason. validation.json reports counts and checked identities. review.html and paytm_sample.md are descriptive only.

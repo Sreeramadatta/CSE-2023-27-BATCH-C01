@@ -1,4 +1,4 @@
-﻿# AI-Based Investment Assessment of Stocks Using IPO Documents and Quarterly Financial Reports
+﻿# AI based stock investment assessment using IPOs and Financial Report analysis
 
 ## Research design for review
 
@@ -58,3 +58,13 @@ The specification conditions training on sample adequacy but also requests model
 ## M1 implementation notes · 21 December
 
 Used installed Python 3.13.1 in an isolated environment. Paytm prioritized because the issuer archive covers 20 consecutive reporting periods. Keep distinct prospectus copies but count one analytical slot. Separate monthly market ranges from daily prices and keep the NIFTY 500 TRI requirement unchanged. No predictive labels or trading conclusions.
+
+## 22 December 2026 · Extraction decisions
+
+Keep M1 immutable. Use local PyMuPDF for word positions and page rendering, with Windows English OCR only for sparse nonblank pages. Keep candidate values separate from visual checks. Normalize to exact INR except INR per share. Preserve comparatives in raw table evidence. Never treat cumulative or snapshot figures as quarterly flows. Use the SEBI Paytm prospectus as the first indexed offer copy. Retain the issuer variant for inspection. No approved target, validation or cohort changes.
+
+## 22 December 2026 - Official title correction
+
+The project owner approved the following exact title for all modules, reports and the final web application. Preserve its spelling and capitalization.
+
+AI based stock investment assessment using IPOs and Financial Report analysis

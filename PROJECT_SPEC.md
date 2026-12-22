@@ -28,8 +28,7 @@ Start from scratch.
 1. PROJECT TITLE
 ============================================================
 
-AI-Based Investment Assessment of Stocks Using IPO Documents
-and Quarterly Financial Reports
+AI based stock investment assessment using IPOs and Financial Report analysis
 
 Preserve this exact project title throughout the implementation,
 documentation, dashboard and academic reports.

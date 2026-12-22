@@ -2,6 +2,10 @@
 
 ## Project Context
 
+Use this exact official title in all future modules, documentation, reports and the final web application.
+
+AI based stock investment assessment using IPOs and Financial Report analysis
+
 Read PROJECT_SPEC.md completely before performing any
 development task.
 
