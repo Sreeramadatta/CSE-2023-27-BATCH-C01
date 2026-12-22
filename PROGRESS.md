@@ -29,3 +29,8 @@ M2 accepted. M3 processed 29 selected filings from 38, with usable narrative in 
 ## 22 December 2026 | Module 4
 
 M3 approved. M4 executed with 69 company-quarter rows, 80 reviewed current financial facts across quarterly and annual releases, 20 revenue quarters, 17 report NLP quarters, 19 QoQ and 16 YoY growth observations. 53 tests passed. No predictive clearance. Owner review pending.
+
+
+## 22 December 2026 | Module 5
+
+M5 produced 21 Paytm comparisons, including nine narrative and allocation assessments, seven cumulative proceeds dates and three current object rows. Full regression run passed 62 tests. Dashboard and source interpretation await student review. Other three issuers lack matched financials.

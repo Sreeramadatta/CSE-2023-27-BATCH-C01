@@ -78,3 +78,8 @@ Use a bounded, descriptive CPU FinBERT sample, Loughran-McDonald 1993-2025 and d
 ## 22 December 2026 | Module 4
 
 M4 retrospective rows are never cleared for prediction. Isolate annual reports and six-month flows. For descriptive charts use 21 and 63 observed sessions and PRI for price comparisons. NSE lists Nykaa 5:1 bonus ex 2022-11-10, superseding the pending M1 ex-date note. Apply only as of that event. See MODULE4.md for sources. Gross TRI remains the approved provisional target benchmark. No weights or targets created.
+
+
+## 22 December 2026 | Module 5
+
+M5 distinguishes observed changes, deployment in progress, insufficient evidence and unmeasurable language. No deadline verdict. Keep original and updated net proceeds separate, exclude OFS, preserve the FY22 conflict and apply September amendments only to the later evidence. No predictive clearance.

@@ -32,3 +32,8 @@ MODULE3.md defines passage, chunk, dictionary, evidence, risk, feature, inspecti
 ## 22 December 2026 | Module 4
 
 See MODULE4.md and data/module4/feature_dictionary.csv for formulas, units, sources and timing. integrated_features.csv keys are company_id and period_end. Annual context stays separate. Blank means unavailable. Price spread uses PRI. Every predictive_clearance is false.
+
+
+## 22 December 2026 | Module 5
+
+MODULE5.md defines data/module5 schemas. Use comparison_id for comparison-linked disclosures, company_id and period_end with object_code for cumulative proceeds. Monetary values are INR crore unless expressly marked as original units. Blank values remain unknown. See disclosure_evidence.json for supporting terms.

@@ -17,3 +17,8 @@ M1 pilot and M2 accepted through 1646633. Module 3 CPU inference has run and awa
 ## 22 December 2026 | Module 4
 
 Use MODULE4.md and data/module4/review.html for the latest descriptive pilot. All four companies have market and IPO data. Only Paytm has reviewed quarterly financials. Teammate collection continues. No authorization beyond M4.
+
+
+## 22 December 2026 | Module 5
+
+M4 approved. M5 implemented for independent verification. Start with MODULE5.md and data/module5/review.html. Other issuer comparisons require additional verified data and reviewed mappings. M6 is not authorized.

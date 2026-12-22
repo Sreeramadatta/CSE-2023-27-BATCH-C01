@@ -28,3 +28,8 @@ Added the Module 3 CPU NLP pipeline, pinned environment, inspection notes, tests
 ## 22 December 2026 | Module 4
 
 Added Module 4 financial ratios, trends, price diagnostics, evidence-linked descriptive panel, timing audit, offline review, documentation and eight tests. Earlier module outputs preserved.
+
+
+## 22 December 2026 | Module 5
+
+Added Module 5 source-pinned Paytm comparisons, historical and revised proceeds evidence, issuer coverage, offline charts, methodology and nine tests. Upstream implementation and data unchanged.
