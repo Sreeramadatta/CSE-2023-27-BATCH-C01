@@ -31,3 +31,9 @@ Thumbs.db
 
 # Model caches
 .cache/
+/data/
+/logs/
+/models/trained/
+*.pem
+*.key
+*.sqlite*
