@@ -1,0 +1,8 @@
+passage_prefix,reading,comment
+5dd1861e24b4,negative,Past losses and inability to assure profitability. LM counts able and achieve and profitability as positive even under negation.
+8bae5451bb77,positive,Management describes technology benefits. This is aspirational language.
+47a47e5e1a7b,neutral,The planned deployment window describes intended use rather than realized expenditure.
+f49845e76c3b,positive,The issuer explicitly expresses confidence in profitability and momentum.
+88e772f60dc9,ambiguous,Interest income is favorable while the loan is impaired. The extracted counterparty name is unclear.
+56e030e98d3b,ambiguous,The issuer reports compliance. A regulatory match alone can be reassuring or factual.
+4cc2a7b9bb40,negative,The text describes licence cancellation for a named bank. Entity context matters for interpretation.

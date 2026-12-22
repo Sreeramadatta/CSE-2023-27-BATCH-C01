@@ -116,3 +116,13 @@ Paytm is the proposed demonstration issuer. Source scripts are in the repository
 ## 22 December · M2 review gate
 
 M1 pilot accepted. M2 generated a Paytm evidence page ahead of the 26 December review. Verify the separate quarter, six-month cash flow and balance-sheet examples. Further modules require student approval. December 31 remains a high-risk descriptive MVP deadline.
+
+
+## 22 December 2026 | Module 3 pilot and market intake
+
+M2 verified. Review the executed M3 pilot and M1 market supplement by December 26 using MODULE3.md and MARKET_INTAKE.md. Resolve release timing, export provenance, calendar and action evidence in parallel. M4 requires explicit approval. December 31 descriptive integration remains conditional on approvals and data verification. Defer predictive claims and extended validation.
+
+
+## 22 December 2026 | Module 4
+
+M3 approved as a descriptive pilot. M4 implemented for the December 26 review. Owner verification gates M5. December 31 descriptive integration remains conditional on later approvals. Release timing and full action coverage block predictive work.

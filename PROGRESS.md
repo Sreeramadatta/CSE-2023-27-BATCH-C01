@@ -19,3 +19,13 @@ The student verified the M1 browser page, Git exclusions and 13 tests. The team 
 Processed 38 PDFs and 9,012 pages. 192 financial table pages, including alternate copies. 343 normalized rows, 83 visually checked and 260 unreviewed. The 20 Paytm quarters have checked consolidated revenue, other income and total income. Cash flows in the latest sample cover six months. 126 Windows OCR attempts, 121 nonempty. 599 review entries. Two repeat runs reused all 38 documents and 498 local M2 files had identical hashes. 25 tests passed in 3.54 seconds using a fresh project-local pytest directory. All 47 local HTML targets resolve. Browser appearance awaits student inspection.
 
 Next gate is student verification of MODULE2.md and data/module2/review.html. M3 can start with reviewed text after approval. M4 can later use reviewed subsets only. Full statement coverage, release timing, XBRL checks, complete market data and representative accuracy evaluation remain open. The December 26 extraction sample is available. A December 31 end-to-end MVP remains at risk.
+
+
+## 22 December 2026 | Module 3 pilot and market intake
+
+M2 accepted. M3 processed 29 selected filings from 38, with usable narrative in 26 and 140 CPU FinBERT chunks. A cached rerun reproduced 14 stable artifacts. See data/module3/review.html. M1 supplement audited 19 files and 7,082 daily records through 2026-12-21. See data/market_intake/2026-12-21/review.html. Seven review flags. All 45 tests passed including 25 prior regressions. Pending owner inspection, publication evidence, source provenance, action reconciliation and broader coverage. No M4 work.
+
+
+## 22 December 2026 | Module 4
+
+M3 approved. M4 executed with 69 company-quarter rows, 80 reviewed current financial facts across quarterly and annual releases, 20 revenue quarters, 17 report NLP quarters, 19 QoQ and 16 YoY growth observations. 53 tests passed. No predictive clearance. Owner review pending.

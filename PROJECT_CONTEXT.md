@@ -7,3 +7,13 @@ Only M1 is authorized. Eternal, FSN E-Commerce Ventures, One 97 Communications a
 ## 22 December 2026 · Current scope supersedes initial M1 status
 
 Student approved M1 pilot progression and M2. Use MODULE2.md for the extraction pipeline, verified financial subset, review limits and local OCR workflow. M2 awaits inspection. No expansion or later module authorized.
+
+
+## 22 December 2026 | Module 3 pilot and market intake
+
+M1 pilot and M2 accepted through 1646633. Module 3 CPU inference has run and awaits owner verification. See MODULE3.md and MARKET_INTAKE.md. The new 19-file audit supersedes earlier market availability counts. M4 and dataset expansion remain unauthorized.
+
+
+## 22 December 2026 | Module 4
+
+Use MODULE4.md and data/module4/review.html for the latest descriptive pilot. All four companies have market and IPO data. Only Paytm has reviewed quarterly financials. Teammate collection continues. No authorization beyond M4.

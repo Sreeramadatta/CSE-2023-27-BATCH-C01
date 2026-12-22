@@ -22,3 +22,13 @@ See tables.py for the complete ordered column lists, nullable types and CSV read
 - financial_metrics.csv includes all candidate and checked rows with provenance. verified_metrics.csv contains only visually reviewed values. Source line numbers are one-based grouped lines, blank for manual-only records. Scope is consolidated or standalone. Duration is quarter, half_year, year or as_at. Original reported values and units remain alongside normalized INR or INR/share. Status distinguishes text candidate, visual match and visual transcription. Publication time may remain blank. No availability assumption. Audit signals are header hints only.
 - ipo_disclosures.csv indexes source-linked page excerpts by tag. Use the full clean page for context. Review repeated sections across prospectus versions. page_checks.csv and disclosure_checks.csv in the project root store review evidence.
 - issues.csv has document, page and reason. validation.json reports counts and checked identities. review.html and paytm_sample.md are descriptive only.
+
+
+## 22 December 2026 | Module 3 pilot and market intake
+
+MODULE3.md defines passage, chunk, dictionary, evidence, risk, feature, inspection and demonstration term schemas in data/module3. Join using document_id and passage_id, then chunk_id for sentiment. Blank numeric features mean unavailable. MARKET_INTAKE.md defines manifest, daily, coverage, issues and monthly under data/market_intake/2026-12-21. Series and date identify a daily record. File and record trace to hashed exports.
+
+
+## 22 December 2026 | Module 4
+
+See MODULE4.md and data/module4/feature_dictionary.csv for formulas, units, sources and timing. integrated_features.csv keys are company_id and period_end. Annual context stays separate. Blank means unavailable. Price spread uses PRI. Every predictive_clearance is false.

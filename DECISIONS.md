@@ -68,3 +68,13 @@ Keep M1 immutable. Use local PyMuPDF for word positions and page rendering, with
 The project owner approved the following exact title for all modules, reports and the final web application. Preserve its spelling and capitalization.
 
 AI based stock investment assessment using IPOs and Financial Report analysis
+
+
+## 22 December 2026 | Module 3 pilot and market intake
+
+Use a bounded, descriptive CPU FinBERT sample, Loughran-McDonald 1993-2025 and demonstration-only corpus TF-IDF. Keep release types separate, missing narrative null and all predictive clearance false. Fit any future vocabulary within training folds. For the market supplement retain gross TRI, net TRI and PRI separately. Exclude unreliable delivery percentages. No adjustment inferred from price breaks. No methodology change or authorization for M4.
+
+
+## 22 December 2026 | Module 4
+
+M4 retrospective rows are never cleared for prediction. Isolate annual reports and six-month flows. For descriptive charts use 21 and 63 observed sessions and PRI for price comparisons. NSE lists Nykaa 5:1 bonus ex 2022-11-10, superseding the pending M1 ex-date note. Apply only as of that event. See MODULE4.md for sources. Gross TRI remains the approved provisional target benchmark. No weights or targets created.

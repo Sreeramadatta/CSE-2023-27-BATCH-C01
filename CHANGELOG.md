@@ -18,3 +18,13 @@
 Official title corrected in the specification, documentation, source snapshots and both offline review pages.
 
 AI based stock investment assessment using IPOs and Financial Report analysis
+
+
+## 22 December 2026 | Module 3 pilot and market intake
+
+Added the Module 3 CPU NLP pipeline, pinned environment, inspection notes, tests and offline review. Added an independent read-only Module 1 market intake for the 19 supplied exports, monthly reconciliation, tests and review. Preserved earlier outputs. No labels or predictive models.
+
+
+## 22 December 2026 | Module 4
+
+Added Module 4 financial ratios, trends, price diagnostics, evidence-linked descriptive panel, timing audit, offline review, documentation and eight tests. Earlier module outputs preserved.
